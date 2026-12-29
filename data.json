@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:49:40Z",
+  "updated": "2026-12-29T07:15:00Z",
   "games": [
     {
       "week": 1,
@@ -267,18 +267,6 @@
     },
     {
       "seed": 3,
-      "team": "New York Giants",
-      "abbr": "NYG",
-      "wins": 8,
-      "losses": 5,
-      "ties": 1,
-      "division": "NFC East",
-      "note": "Division leader",
-      "pct": ".607",
-      "clinch": ""
-    },
-    {
-      "seed": 4,
       "team": "Carolina Panthers",
       "abbr": "CAR",
       "wins": 9,
@@ -290,15 +278,27 @@
       "clinch": "y"
     },
     {
+      "seed": 4,
+      "team": "New York Giants",
+      "abbr": "NYG",
+      "wins": 8,
+      "losses": 6,
+      "ties": 1,
+      "division": "NFC East",
+      "note": "Division leader",
+      "pct": ".567",
+      "clinch": ""
+    },
+    {
       "seed": 5,
       "team": "Detroit Lions",
       "abbr": "DET",
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0,
       "division": "NFC North",
       "note": "Wild card",
-      "pct": ".786",
+      "pct": ".800",
       "clinch": "x"
     },
     {
@@ -470,8 +470,8 @@
     },
     {
       "topic": "clinch",
-      "text": "The 49ers (13-2) have clinched the NFC West and a playoff berth; their lead over the Bears (12-3) for the No. 1 seed is one game with two left. San Francisco can clinch the No. 1 seed in Week 17 only if the Giants beat the Lions Monday night, the 49ers beat the Eagles and the Bears lose to the Lions. Bears, Lions and Panthers have clinched.",
-      "source": "Yahoo Sports, Dec 27; Bleacher Report, Dec 27"
+      "text": "The 49ers (13-2) hold the NFC's best record with two games left; the Bears and Lions are both 12-3 and meet in Week 17 at Soldier Field. After Detroit's 17-10 win over the Giants on Monday night, San Francisco's only Week 17 path to the No. 1 seed is beating the Eagles plus a Bears-Lions tie; otherwise it carries to Week 18. Seeding tiebreakers have not been resolved because San Francisco has not played either team this season.",
+      "source": "49ersWebZone, Dec 28; SI Week 17 clinching scenarios"
     },
     {
       "topic": "schedule",
@@ -480,8 +480,8 @@
     },
     {
       "topic": "line",
-      "text": "49ers are favored by 17.5 over the Eagles, total 46.5 (as of Dec 27).",
-      "source": "Yahoo Sports Week 17 odds"
+      "text": "49ers are favored by 17.5 over the Eagles, total 46.5 (as of Dec 27). Rain is forecast; it is the 49ers' largest spread of the season.",
+      "source": "Yahoo Sports Week 17 odds; 49ersWebZone Dec 28"
     },
     {
       "topic": "opponent",
@@ -495,8 +495,8 @@
     },
     {
       "topic": "nfc",
-      "text": "Seahawks beat the Rams 20-13 to improve to 10-5; Vikings lost to Washington (10-5); Panthers won (9-6). Lions play the Giants Monday night.",
-      "source": "Bleacher Report, Dec 27"
+      "text": "Lions beat the Giants 17-10 on Monday night (Detroit 12-3, New York 8-6-1). Seahawks beat the Rams 20-13 (10-5); Vikings lost to Washington (10-5); Panthers won (9-6).",
+      "source": "Bleacher Report, Dec 27; NewsBreak/SportsNewsReport, Dec 28"
     }
   ],
   "detail": [
@@ -508,15 +508,15 @@
     },
     {
       "kind": "key",
-      "title": "No. 1 seed still alive",
-      "text": "At 13-2, San Francisco leads Chicago (12-3) by one game; a Week 17 win plus a Bears loss to Detroit and a Giants win over the Lions Monday would clinch it.",
-      "source": "Yahoo Sports, Dec 27"
+      "title": "No. 1 seed path narrowed",
+      "text": "Detroit's 17-10 Monday win over the Giants left the Bears and Lions both 12-3. San Francisco (13-2) can only clinch the No. 1 seed in Week 17 by beating the Eagles and getting a Bears-Lions tie; otherwise it goes to Week 18.",
+      "source": "49ersWebZone, Dec 28; SI"
     },
     {
       "kind": "key",
       "title": "Eagles eliminated",
-      "text": "Philadelphia was 4-10 and out of the playoff race with three straight losses as of Dec 22; San Francisco is a 17.5-point favorite.",
-      "source": "Yahoo Sports, Dec 22 and Dec 27"
+      "text": "Philadelphia was 4-10 and out of the playoff race with three straight losses as of Dec 22; San Francisco is a 17.5-point favorite. Rain is forecast for the game.",
+      "source": "Yahoo Sports, Dec 22 and Dec 27; 49ersWebZone, Dec 28"
     },
     {
       "kind": "key",
