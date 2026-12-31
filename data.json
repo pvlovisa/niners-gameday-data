@@ -1,1 +1,688 @@
-{"updated":"2026-12-31T13:15:00Z","games":[{"week":1,"kickoff_utc":"2026-09-11T00:35:00Z","opponent":"Rams","opp_abbr":"LA","site":"away","status":"final","sf_pts":27,"opp_pts":7,"win_prob":null,"note":"Melbourne, Australia","opp_color":"#003594","opp_color2":"#ffd100"},{"week":2,"kickoff_utc":"2026-09-20T20:25:00Z","opponent":"Dolphins","opp_abbr":"MIA","site":"home","status":"final","sf_pts":35,"opp_pts":13,"win_prob":null,"note":"","opp_color":"#008e97","opp_color2":"#fc4c02"},{"week":3,"kickoff_utc":"2026-09-27T20:05:00Z","opponent":"Cardinals","opp_abbr":"ARI","site":"home","status":"final","sf_pts":36,"opp_pts":30,"win_prob":null,"note":"","opp_color":"#97233f","opp_color2":"#000000"},{"week":4,"kickoff_utc":"2026-10-04T20:25:00Z","opponent":"Broncos","opp_abbr":"DEN","site":"home","status":"final","sf_pts":24,"opp_pts":14,"win_prob":null,"note":"","opp_color":"#fb4f14","opp_color2":"#002244"},{"week":5,"kickoff_utc":"2026-10-11T20:25:00Z","opponent":"Seahawks","opp_abbr":"SEA","site":"away","status":"final","sf_pts":32,"opp_pts":29,"win_prob":null,"note":"","opp_color":"#002244","opp_color2":"#69be28"},{"week":6,"kickoff_utc":"2026-10-20T00:15:00Z","opponent":"Commanders","opp_abbr":"WAS","site":"home","status":"final","sf_pts":23,"opp_pts":17,"win_prob":null,"note":"Monday Night","opp_color":"#5a1414","opp_color2":"#ffb612"},{"week":7,"kickoff_utc":"2026-10-25T17:00:00Z","opponent":"Falcons","opp_abbr":"ATL","site":"away","status":"final","sf_pts":20,"opp_pts":29,"win_prob":null,"note":"","opp_color":"#a71930","opp_color2":"#000000"},{"week":9,"kickoff_utc":"2026-11-08T21:25:00Z","opponent":"Raiders","opp_abbr":"LV","site":"home","status":"final","sf_pts":38,"opp_pts":17,"win_prob":null,"note":"","opp_color":"#000000","opp_color2":"#a5acaf"},{"week":10,"kickoff_utc":"2026-11-15T21:25:00Z","opponent":"Cowboys","opp_abbr":"DAL","site":"away","status":"final","sf_pts":46,"opp_pts":40,"win_prob":null,"note":"","opp_color":"#041e42","opp_color2":"#869397"},{"week":11,"kickoff_utc":"2026-11-23T01:20:00Z","opponent":"Vikings","opp_abbr":"MIN","site":"home","status":"final","sf_pts":35,"opp_pts":10,"win_prob":null,"note":"Sunday Night","opp_color":"#4f2683","opp_color2":"#ffc62f"},{"week":12,"kickoff_utc":"2026-11-29T21:25:00Z","opponent":"Seahawks","opp_abbr":"SEA","site":"home","status":"final","sf_pts":20,"opp_pts":17,"win_prob":null,"note":"","opp_color":"#002244","opp_color2":"#69be28"},{"week":13,"kickoff_utc":"2026-12-06T18:00:00Z","opponent":"Giants","opp_abbr":"NYG","site":"away","status":"final","sf_pts":33,"opp_pts":23,"win_prob":null,"note":"","opp_color":"#0b2265","opp_color2":"#a71930"},{"week":14,"kickoff_utc":"2026-12-13T21:25:00Z","opponent":"Rams","opp_abbr":"LA","site":"home","status":"final","sf_pts":27,"opp_pts":12,"win_prob":null,"note":"Levi's Stadium","opp_color":"#003594","opp_color2":"#ffd100"},{"week":15,"kickoff_utc":"2026-12-18T01:15:00Z","opponent":"Chargers","opp_abbr":"LAC","site":"away","status":"final","sf_pts":31,"opp_pts":21,"win_prob":null,"note":"Thursday Night","opp_color":"#0080c6","opp_color2":"#ffc20e"},{"week":16,"kickoff_utc":"2026-12-27T21:25:00Z","opponent":"Chiefs","opp_abbr":"KC","site":"away","status":"final","sf_pts":9,"opp_pts":20,"win_prob":null,"note":"","opp_color":"#e31837","opp_color2":"#ffb81c"},{"week":17,"kickoff_utc":"2027-01-03T21:25:00Z","opponent":"Eagles","opp_abbr":"PHI","site":"home","status":"scheduled","sf_pts":null,"opp_pts":null,"win_prob":null,"note":"Flexed from Sunday Night: 4:25 PM ET on FOX","opp_color":"#004c54","opp_color2":"#a5acaf"},{"week":18,"kickoff_utc":"2027-01-10T18:00:00Z","opponent":"Cardinals","opp_abbr":"ARI","site":"away","status":"scheduled","sf_pts":null,"opp_pts":null,"win_prob":null,"note":"Flex: time may change","opp_color":"#97233f","opp_color2":"#000000"}],"standings":[{"seed":1,"team":"San Francisco 49ers","abbr":"SF","wins":13,"losses":2,"ties":0,"division":"NFC West","note":"Division leader (NFC West clinched)","pct":".867","clinch":"y"},{"seed":2,"team":"Chicago Bears","abbr":"CHI","wins":12,"losses":3,"ties":0,"division":"NFC North","note":"Division leader","pct":".800","clinch":"x"},{"seed":3,"team":"Carolina Panthers","abbr":"CAR","wins":9,"losses":6,"ties":0,"division":"NFC South","note":"Division leader","pct":".600","clinch":"y"},{"seed":4,"team":"New York Giants","abbr":"NYG","wins":8,"losses":6,"ties":1,"division":"NFC East","note":"Division leader","pct":".567","clinch":""},{"seed":5,"team":"Detroit Lions","abbr":"DET","wins":12,"losses":3,"ties":0,"division":"NFC North","note":"Wild card","pct":".800","clinch":"x"},{"seed":6,"team":"Minnesota Vikings","abbr":"MIN","wins":10,"losses":5,"ties":0,"division":"NFC North","note":"Wild card","pct":".667","clinch":""},{"seed":7,"team":"Seattle Seahawks","abbr":"SEA","wins":10,"losses":5,"ties":0,"division":"NFC West","note":"Wild card","pct":".667","clinch":""},{"seed":8,"team":"Los Angeles Rams","abbr":"LA","wins":8,"losses":7,"ties":0,"division":"NFC West","note":"Out for now","pct":".533","clinch":""},{"seed":9,"team":"Green Bay Packers","abbr":"GB","wins":8,"losses":7,"ties":0,"division":"NFC North","note":"Out for now","pct":".533","clinch":""}],"leaders":[{"player":"Brock Purdy","pos":"QB","stat":"Passing yards","value":3682},{"player":"Brock Purdy","pos":"QB","stat":"Passing TDs","value":32},{"player":"Brock Purdy","pos":"QB","stat":"Interceptions","value":8},{"player":"Brock Purdy","pos":"QB","stat":"Passer rating","value":120.3},{"player":"Christian McCaffrey","pos":"RB","stat":"Rushing yards","value":826},{"player":"Christian McCaffrey","pos":"RB","stat":"Receiving yards","value":663},{"player":"Christian McCaffrey","pos":"RB","stat":"Total TDs","value":17},{"player":"George Kittle","pos":"TE","stat":"Receptions","value":55},{"player":"George Kittle","pos":"TE","stat":"Receiving yards","value":724},{"player":"George Kittle","pos":"TE","stat":"TDs","value":11}],"injuries":[{"player":"Mike Evans","pos":"WR","injury":"Achilles","status":"Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"},{"player":"Deebo Samuel","pos":"WR","injury":"Shoulder","status":"Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"},{"player":"Deommodore Lenoir","pos":"CB","injury":"Knee","status":"Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"},{"player":"Dominick Puni","pos":"G","injury":"Knee","status":"Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"},{"player":"Romello Height","pos":"DE","injury":"Knee","status":"Left KC game, did not return; being monitored this week"},{"player":"Ji'Ayir Brown","pos":"S","injury":"Groin","status":"Left KC game, did not return; being monitored this week"},{"player":"Mykel Williams","pos":"DE","injury":"Concussion evaluation","status":"Cleared to return vs. KC; being monitored this week"},{"player":"Dre Greenlaw","pos":"LB","injury":"Neck","status":"Was questionable for KC; Week 17 status not yet reported"}],"notes":[{"topic":"result","text":"Chiefs beat the 49ers 20-9 in Kansas City in Week 16. Eddy Pineiro kicked all of San Francisco's points (21, 53, 41 yards); Purdy went 20-of-33 for 206 yards with two interceptions and a lost fumble, and the 49ers gained 215 yards and failed twice in the red zone.","source":"NBC Bay Area, Dec 27"},{"topic":"clinch","text":"The 49ers (13-2) hold the NFC's best record with two games left; the Bears and Lions are both 12-3 and meet in Week 17 at Soldier Field. After Detroit's 17-10 win over the Giants on Monday night, San Francisco's only Week 17 path to the No. 1 seed is beating the Eagles plus a Bears-Lions tie; otherwise it carries to Week 18. Seeding tiebreakers have not been resolved because San Francisco has not played either team this season.","source":"49ersWebZone, Dec 28; SI Week 17 clinching scenarios"},{"topic":"schedule","text":"Eagles at 49ers was flexed out of Sunday Night Football: now Sunday, Jan. 3, 4:25 p.m. ET (1:25 p.m. PT) on FOX at Levi's Stadium.","source":"Yahoo Sports; 49ersWebZone"},{"topic":"line","text":"49ers are favored by 17.5 over the Eagles (DraftKings), total 42.5 (as of Dec 31; earlier 46.5). Rain was forecast; it is the 49ers' largest spread of the season.","source":"SI Week 17 odds (DraftKings); Yahoo Sports; 49ersWebZone Dec 28"},{"topic":"opponent","text":"The Eagles were 4-10 and eliminated from playoff contention after a 25-17 loss to Seattle, their third straight loss, as of Dec 22.","source":"Yahoo Sports, Dec 22"},{"topic":"injury","text":"Height (knee) and Brown (groin) left the KC game and did not return; Williams (concussion evaluation) was cleared. Evans, Samuel, Lenoir and Puni sat out and Shanahan said none were close to playing.","source":"49ersWebZone, Dec 27"},{"topic":"nfc","text":"Lions beat the Giants 17-10 on Monday night (Detroit 12-3, New York 8-6-1). Seahawks beat the Rams 20-13 (10-5); Vikings lost to Washington (10-5); Panthers won (9-6).","source":"Bleacher Report, Dec 27; NewsBreak/SportsNewsReport, Dec 28"}],"detail":[{"kind":"key","title":"Offense stalls at Kansas City","text":"The 49ers managed 215 yards and three Pineiro field goals in the 20-9 loss; Purdy threw two interceptions and lost a fumble.","source":"NBC Bay Area, Dec 27"},{"kind":"key","title":"No. 1 seed path narrowed","text":"Detroit's 17-10 Monday win over the Giants left the Bears and Lions both 12-3. San Francisco (13-2) can only clinch the No. 1 seed in Week 17 by beating the Eagles and getting a Bears-Lions tie; otherwise it goes to Week 18.","source":"49ersWebZone, Dec 28; SI"},{"kind":"key","title":"Eagles eliminated","text":"Philadelphia was 4-10 and out of the playoff race with three straight losses as of Dec 22; San Francisco is a 17.5-point favorite. Rain is forecast for the game.","source":"Yahoo Sports, Dec 22 and Dec 27; 49ersWebZone, Dec 28"},{"kind":"key","title":"Injury watch","text":"Evans (Achilles), Samuel (shoulder), Lenoir (knee) and Puni (knee) were out vs. KC; rookie DE Romello Height (knee) and S Ji'Ayir Brown (groin) left the game.","source":"49ersWebZone, Dec 27"},{"kind":"key","title":"Kickoff change","text":"Flexed to Sunday, Jan. 3, 4:25 p.m. ET on FOX from Sunday Night Football.","source":"Yahoo Sports; 49ersWebZone"},{"kind":"history","title":"First meeting","text":"1951","detail":"Eagles won 21-14 (Oct. 6, 1951)","source":"ChampsOrChumps; Niner Noise"},{"kind":"history","title":"Last playoff meeting (to this source)","text":"2022 NFC Championship, Jan. 29, 2023","detail":"Eagles won 31-7; Purdy tore his UCL on the opening drive","source":"49ers.com; ChampsOrChumps"}],"rivalry":{"LA":[{"title":"First meeting","text":"Oct. 1, 1950 at Kezar Stadium. Rams 35, 49ers 14.","source":"49ers.com; Wikipedia"},{"title":"Division originals","text":"The 49ers and Rams are the only two teams in the NFC West since it formed in 1970.","source":"49ers.com"},{"title":"1989 NFC title game","text":"49ers 30, Rams 3 at Candlestick on Jan. 14, 1990, then a 55-10 win over Denver in Super Bowl XXIV.","source":"49ers.com; Wikipedia"},{"title":"17 straight","text":"The 49ers beat the Rams 17 times in a row from 1990 to 1998. It ended Oct. 10, 1999, a 42-20 Rams win.","source":"49ers.com"},{"title":"Biggest blowouts","text":"49ers 48-0 in 1987. Rams 56-7 in 1958.","source":"Wikipedia"},{"title":"2021 NFC title game","text":"Rams 20, 49ers 17 after trailing 17-7 in the fourth quarter. The Rams went on to win Super Bowl LVI.","source":"Wikipedia; Ticketmaster blog"},{"title":"Shanahan and McVay","text":"Kyle Shanahan and Sean McVay coached together in Washington before facing each other as head coaches.","source":"Yahoo Sports"}],"LAC":[{"title":"First meeting","text":"Sept. 17, 1972. 49ers 34, Chargers 3.","source":"Chargers.com"},{"title":"Dead even","text":"The series is tied 8-8 over 16 meetings, counting Super Bowl XXIX.","source":"Chargers.com; ChampsOrChumps"},{"title":"1994 preview","text":"The 49ers won 38-15 in San Diego during the 1994 regular season, weeks before meeting the Chargers again in the Super Bowl.","source":"Wikipedia; ChampsOrChumps"},{"title":"Super Bowl XXIX","text":"49ers 49, Chargers 26 on Jan. 29, 1995. Steve Young threw a Super Bowl-record six TD passes and was MVP; Jerry Rice had 149 yards and 3 TDs.","source":"Wikipedia"},{"title":"Scoring outbursts","text":"49ers 45-17 on Dec. 3, 2000. Chargers 48-19 in San Francisco on Oct. 15, 2006.","source":"Chargers.com"},{"title":"Harbaugh connection","text":"Chargers coach Jim Harbaugh coached the 49ers from 2011 to 2014, going 49-22-1 with three straight NFC title games and a trip to Super Bowl XLVII.","source":"Chargers.com"}],"KC":[{"title":"First meeting","text":"Dec. 6, 1971 at Candlestick Park: Chiefs 26, 49ers 17.","source":"Sports Illustrated"},{"title":"Series record","text":"Kansas City leads the all-time series 9-7 across 16 meetings, including two Super Bowls.","source":"Pro Football Network"},{"title":"49ers' biggest win","text":"Nov. 17, 1985 at Candlestick: 49ers 31, Chiefs 3.","source":"Sports Illustrated"},{"title":"Chiefs' biggest wins","text":"Chiefs 41, 49ers 0 on Oct. 1, 2006 and Chiefs 44, 49ers 9 on Nov. 30, 1997, both at Arrowhead.","source":"Sports Illustrated"},{"title":"Super Bowl LIV","text":"The 49ers led 20-10 late in the third quarter before Kansas City rallied to win the championship.","source":"Pro Football Network"},{"title":"Super Bowl LVIII","text":"Feb. 11, 2024: the Chiefs beat the 49ers in overtime on a 3-yard Mahomes touchdown pass to Mecole Hardman; San Francisco had led 22-19 after an overtime field goal.","source":"Pro Football Network"},{"title":"Last 49ers win","text":"Oct. 5, 2014 at Levi's Stadium: 49ers 22, Chiefs 17, the most recent 49ers win in the series (7 wins in the 16-game series by the 9-7 record).","source":"Sports Illustrated"}],"PHI":[{"title":"First meeting","text":"Oct. 6, 1951 in Philadelphia: Eagles 21, 49ers 14.","source":"ChampsOrChumps; Niner Noise"},{"title":"1996 wild-card shutout","text":"The 49ers beat the Eagles 14-0 in the NFC Wild Card game on Dec. 29, 1996 at San Francisco.","source":"Niner Noise; PhillyVoice; ChampsOrChumps"},{"title":"2022 NFC title game","text":"Jan. 29, 2023: Eagles 31, 49ers 7 in Philadelphia. Purdy tore his UCL on the opening drive. The Eagles lost Super Bowl LVII to Kansas City.","source":"49ers.com; CBS News; ChampsOrChumps"},{"title":"2020 meeting","text":"Oct. 4, 2020: Eagles 25, 49ers 20. Brandon Aiyuk hurdled an Eagles defender on a 38-yard touchdown run.","source":"Niner Noise; ChampsOrChumps"},{"title":"2021 meeting","text":"Sept. 19, 2021: 49ers 17, Eagles 11 in Philadelphia. Jimmy Garoppolo scored both 49ers touchdowns.","source":"Niner Noise; PhillyVoice"},{"title":"Rhodes connection","text":"Ray Rhodes was the 49ers' defensive coordinator before becoming Eagles head coach in 1995.","source":"Niner Noise"}]}}
+{
+  "updated": "2026-12-31T13:15:00Z",
+  "games": [
+    {
+      "week": 1,
+      "kickoff_utc": "2026-09-11T00:35:00Z",
+      "opponent": "Rams",
+      "opp_abbr": "LA",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 27,
+      "opp_pts": 7,
+      "win_prob": null,
+      "note": "Melbourne, Australia",
+      "opp_color": "#003594",
+      "opp_color2": "#ffd100"
+    },
+    {
+      "week": 2,
+      "kickoff_utc": "2026-09-20T20:25:00Z",
+      "opponent": "Dolphins",
+      "opp_abbr": "MIA",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 35,
+      "opp_pts": 13,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#008e97",
+      "opp_color2": "#fc4c02"
+    },
+    {
+      "week": 3,
+      "kickoff_utc": "2026-09-27T20:05:00Z",
+      "opponent": "Cardinals",
+      "opp_abbr": "ARI",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 36,
+      "opp_pts": 30,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#97233f",
+      "opp_color2": "#000000"
+    },
+    {
+      "week": 4,
+      "kickoff_utc": "2026-10-04T20:25:00Z",
+      "opponent": "Broncos",
+      "opp_abbr": "DEN",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 24,
+      "opp_pts": 14,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#fb4f14",
+      "opp_color2": "#002244"
+    },
+    {
+      "week": 5,
+      "kickoff_utc": "2026-10-11T20:25:00Z",
+      "opponent": "Seahawks",
+      "opp_abbr": "SEA",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 32,
+      "opp_pts": 29,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#002244",
+      "opp_color2": "#69be28"
+    },
+    {
+      "week": 6,
+      "kickoff_utc": "2026-10-20T00:15:00Z",
+      "opponent": "Commanders",
+      "opp_abbr": "WAS",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 23,
+      "opp_pts": 17,
+      "win_prob": null,
+      "note": "Monday Night",
+      "opp_color": "#5a1414",
+      "opp_color2": "#ffb612"
+    },
+    {
+      "week": 7,
+      "kickoff_utc": "2026-10-25T17:00:00Z",
+      "opponent": "Falcons",
+      "opp_abbr": "ATL",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 20,
+      "opp_pts": 29,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#a71930",
+      "opp_color2": "#000000"
+    },
+    {
+      "week": 9,
+      "kickoff_utc": "2026-11-08T21:25:00Z",
+      "opponent": "Raiders",
+      "opp_abbr": "LV",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 38,
+      "opp_pts": 17,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#000000",
+      "opp_color2": "#a5acaf"
+    },
+    {
+      "week": 10,
+      "kickoff_utc": "2026-11-15T21:25:00Z",
+      "opponent": "Cowboys",
+      "opp_abbr": "DAL",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 46,
+      "opp_pts": 40,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#041e42",
+      "opp_color2": "#869397"
+    },
+    {
+      "week": 11,
+      "kickoff_utc": "2026-11-23T01:20:00Z",
+      "opponent": "Vikings",
+      "opp_abbr": "MIN",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 35,
+      "opp_pts": 10,
+      "win_prob": null,
+      "note": "Sunday Night",
+      "opp_color": "#4f2683",
+      "opp_color2": "#ffc62f"
+    },
+    {
+      "week": 12,
+      "kickoff_utc": "2026-11-29T21:25:00Z",
+      "opponent": "Seahawks",
+      "opp_abbr": "SEA",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 20,
+      "opp_pts": 17,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#002244",
+      "opp_color2": "#69be28"
+    },
+    {
+      "week": 13,
+      "kickoff_utc": "2026-12-06T18:00:00Z",
+      "opponent": "Giants",
+      "opp_abbr": "NYG",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 33,
+      "opp_pts": 23,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#0b2265",
+      "opp_color2": "#a71930"
+    },
+    {
+      "week": 14,
+      "kickoff_utc": "2026-12-13T21:25:00Z",
+      "opponent": "Rams",
+      "opp_abbr": "LA",
+      "site": "home",
+      "status": "final",
+      "sf_pts": 27,
+      "opp_pts": 12,
+      "win_prob": null,
+      "note": "Levi's Stadium",
+      "opp_color": "#003594",
+      "opp_color2": "#ffd100"
+    },
+    {
+      "week": 15,
+      "kickoff_utc": "2026-12-18T01:15:00Z",
+      "opponent": "Chargers",
+      "opp_abbr": "LAC",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 31,
+      "opp_pts": 21,
+      "win_prob": null,
+      "note": "Thursday Night",
+      "opp_color": "#0080c6",
+      "opp_color2": "#ffc20e"
+    },
+    {
+      "week": 16,
+      "kickoff_utc": "2026-12-27T21:25:00Z",
+      "opponent": "Chiefs",
+      "opp_abbr": "KC",
+      "site": "away",
+      "status": "final",
+      "sf_pts": 9,
+      "opp_pts": 20,
+      "win_prob": null,
+      "note": "",
+      "opp_color": "#e31837",
+      "opp_color2": "#ffb81c"
+    },
+    {
+      "week": 17,
+      "kickoff_utc": "2027-01-03T21:25:00Z",
+      "opponent": "Eagles",
+      "opp_abbr": "PHI",
+      "site": "home",
+      "status": "scheduled",
+      "sf_pts": null,
+      "opp_pts": null,
+      "win_prob": null,
+      "note": "Flexed from Sunday Night: 4:25 PM ET on FOX",
+      "opp_color": "#004c54",
+      "opp_color2": "#a5acaf"
+    },
+    {
+      "week": 18,
+      "kickoff_utc": "2027-01-10T18:00:00Z",
+      "opponent": "Cardinals",
+      "opp_abbr": "ARI",
+      "site": "away",
+      "status": "scheduled",
+      "sf_pts": null,
+      "opp_pts": null,
+      "win_prob": null,
+      "note": "Flex: time may change",
+      "opp_color": "#97233f",
+      "opp_color2": "#000000"
+    }
+  ],
+  "standings": [
+    {
+      "seed": 1,
+      "team": "San Francisco 49ers",
+      "abbr": "SF",
+      "wins": 13,
+      "losses": 2,
+      "ties": 0,
+      "division": "NFC West",
+      "note": "Division leader (NFC West clinched)",
+      "pct": ".867",
+      "clinch": "y"
+    },
+    {
+      "seed": 2,
+      "team": "Chicago Bears",
+      "abbr": "CHI",
+      "wins": 12,
+      "losses": 3,
+      "ties": 0,
+      "division": "NFC North",
+      "note": "Division leader",
+      "pct": ".800",
+      "clinch": "x"
+    },
+    {
+      "seed": 3,
+      "team": "Carolina Panthers",
+      "abbr": "CAR",
+      "wins": 9,
+      "losses": 6,
+      "ties": 0,
+      "division": "NFC South",
+      "note": "Division leader",
+      "pct": ".600",
+      "clinch": "y"
+    },
+    {
+      "seed": 4,
+      "team": "New York Giants",
+      "abbr": "NYG",
+      "wins": 8,
+      "losses": 6,
+      "ties": 1,
+      "division": "NFC East",
+      "note": "Division leader",
+      "pct": ".567",
+      "clinch": ""
+    },
+    {
+      "seed": 5,
+      "team": "Detroit Lions",
+      "abbr": "DET",
+      "wins": 12,
+      "losses": 3,
+      "ties": 0,
+      "division": "NFC North",
+      "note": "Wild card",
+      "pct": ".800",
+      "clinch": "x"
+    },
+    {
+      "seed": 6,
+      "team": "Minnesota Vikings",
+      "abbr": "MIN",
+      "wins": 10,
+      "losses": 5,
+      "ties": 0,
+      "division": "NFC North",
+      "note": "Wild card",
+      "pct": ".667",
+      "clinch": ""
+    },
+    {
+      "seed": 7,
+      "team": "Seattle Seahawks",
+      "abbr": "SEA",
+      "wins": 10,
+      "losses": 5,
+      "ties": 0,
+      "division": "NFC West",
+      "note": "Wild card",
+      "pct": ".667",
+      "clinch": ""
+    },
+    {
+      "seed": 8,
+      "team": "Los Angeles Rams",
+      "abbr": "LA",
+      "wins": 8,
+      "losses": 7,
+      "ties": 0,
+      "division": "NFC West",
+      "note": "Out for now",
+      "pct": ".533",
+      "clinch": ""
+    },
+    {
+      "seed": 9,
+      "team": "Green Bay Packers",
+      "abbr": "GB",
+      "wins": 8,
+      "losses": 7,
+      "ties": 0,
+      "division": "NFC North",
+      "note": "Out for now",
+      "pct": ".533",
+      "clinch": ""
+    }
+  ],
+  "leaders": [
+    {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "stat": "Passing yards",
+      "value": 3682
+    },
+    {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "stat": "Passing TDs",
+      "value": 32
+    },
+    {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "stat": "Interceptions",
+      "value": 8
+    },
+    {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "stat": "Passer rating",
+      "value": 120.3
+    },
+    {
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "stat": "Rushing yards",
+      "value": 826
+    },
+    {
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "stat": "Receiving yards",
+      "value": 663
+    },
+    {
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "stat": "Total TDs",
+      "value": 17
+    },
+    {
+      "player": "George Kittle",
+      "pos": "TE",
+      "stat": "Receptions",
+      "value": 55
+    },
+    {
+      "player": "George Kittle",
+      "pos": "TE",
+      "stat": "Receiving yards",
+      "value": 724
+    },
+    {
+      "player": "George Kittle",
+      "pos": "TE",
+      "stat": "TDs",
+      "value": 11
+    }
+  ],
+  "injuries": [
+    {
+      "player": "Mike Evans",
+      "pos": "WR",
+      "injury": "Achilles",
+      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
+    },
+    {
+      "player": "Deebo Samuel",
+      "pos": "WR",
+      "injury": "Shoulder",
+      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
+    },
+    {
+      "player": "Deommodore Lenoir",
+      "pos": "CB",
+      "injury": "Knee",
+      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
+    },
+    {
+      "player": "Dominick Puni",
+      "pos": "G",
+      "injury": "Knee",
+      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
+    },
+    {
+      "player": "Romello Height",
+      "pos": "DE",
+      "injury": "Knee",
+      "status": "Left KC game, did not return; being monitored this week"
+    },
+    {
+      "player": "Ji'Ayir Brown",
+      "pos": "S",
+      "injury": "Groin",
+      "status": "Left KC game, did not return; being monitored this week"
+    },
+    {
+      "player": "Mykel Williams",
+      "pos": "DE",
+      "injury": "Concussion evaluation",
+      "status": "Cleared to return vs. KC; being monitored this week"
+    },
+    {
+      "player": "Dre Greenlaw",
+      "pos": "LB",
+      "injury": "Neck",
+      "status": "Was questionable for KC; Week 17 status not yet reported"
+    }
+  ],
+  "notes": [
+    {
+      "topic": "result",
+      "text": "Chiefs beat the 49ers 20-9 in Kansas City in Week 16. Eddy Pineiro kicked all of San Francisco's points (21, 53, 41 yards); Purdy went 20-of-33 for 206 yards with two interceptions and a lost fumble, and the 49ers gained 215 yards and failed twice in the red zone.",
+      "source": "NBC Bay Area, Dec 27"
+    },
+    {
+      "topic": "clinch",
+      "text": "The 49ers (13-2) hold the NFC's best record with two games left; the Bears and Lions are both 12-3 and meet in Week 17 at Soldier Field. After Detroit's 17-10 win over the Giants on Monday night, San Francisco's only Week 17 path to the No. 1 seed is beating the Eagles plus a Bears-Lions tie; otherwise it carries to Week 18. Seeding tiebreakers have not been resolved because San Francisco has not played either team this season.",
+      "source": "49ersWebZone, Dec 28; SI Week 17 clinching scenarios"
+    },
+    {
+      "topic": "schedule",
+      "text": "Eagles at 49ers was flexed out of Sunday Night Football: now Sunday, Jan. 3, 4:25 p.m. ET (1:25 p.m. PT) on FOX at Levi's Stadium.",
+      "source": "Yahoo Sports; 49ersWebZone"
+    },
+    {
+      "topic": "line",
+      "text": "49ers are favored by 17.5 over the Eagles (DraftKings), total 42.5 (as of Dec 31; earlier 46.5). Rain was forecast; it is the 49ers' largest spread of the season.",
+      "source": "SI Week 17 odds (DraftKings); Yahoo Sports; 49ersWebZone Dec 28"
+    },
+    {
+      "topic": "opponent",
+      "text": "The Eagles were 4-10 and eliminated from playoff contention after a 25-17 loss to Seattle, their third straight loss, as of Dec 22.",
+      "source": "Yahoo Sports, Dec 22"
+    },
+    {
+      "topic": "injury",
+      "text": "Height (knee) and Brown (groin) left the KC game and did not return; Williams (concussion evaluation) was cleared. Evans, Samuel, Lenoir and Puni sat out and Shanahan said none were close to playing.",
+      "source": "49ersWebZone, Dec 27"
+    },
+    {
+      "topic": "nfc",
+      "text": "Lions beat the Giants 17-10 on Monday night (Detroit 12-3, New York 8-6-1). Seahawks beat the Rams 20-13 (10-5); Vikings lost to Washington (10-5); Panthers won (9-6).",
+      "source": "Bleacher Report, Dec 27; NewsBreak/SportsNewsReport, Dec 28"
+    }
+  ],
+  "detail": [
+    {
+      "kind": "key",
+      "title": "Offense stalls at Kansas City",
+      "text": "The 49ers managed 215 yards and three Pineiro field goals in the 20-9 loss; Purdy threw two interceptions and lost a fumble.",
+      "source": "NBC Bay Area, Dec 27"
+    },
+    {
+      "kind": "key",
+      "title": "No. 1 seed path narrowed",
+      "text": "Detroit's 17-10 Monday win over the Giants left the Bears and Lions both 12-3. San Francisco (13-2) can only clinch the No. 1 seed in Week 17 by beating the Eagles and getting a Bears-Lions tie; otherwise it goes to Week 18.",
+      "source": "49ersWebZone, Dec 28; SI"
+    },
+    {
+      "kind": "key",
+      "title": "Eagles eliminated",
+      "text": "Philadelphia was 4-10 and out of the playoff race with three straight losses as of Dec 22; San Francisco is a 17.5-point favorite. Rain is forecast for the game.",
+      "source": "Yahoo Sports, Dec 22 and Dec 27; 49ersWebZone, Dec 28"
+    },
+    {
+      "kind": "key",
+      "title": "Injury watch",
+      "text": "Evans (Achilles), Samuel (shoulder), Lenoir (knee) and Puni (knee) were out vs. KC; rookie DE Romello Height (knee) and S Ji'Ayir Brown (groin) left the game.",
+      "source": "49ersWebZone, Dec 27"
+    },
+    {
+      "kind": "key",
+      "title": "Kickoff change",
+      "text": "Flexed to Sunday, Jan. 3, 4:25 p.m. ET on FOX from Sunday Night Football.",
+      "source": "Yahoo Sports; 49ersWebZone"
+    },
+    {
+      "kind": "history",
+      "title": "First meeting",
+      "text": "1951",
+      "detail": "Eagles won 21-14 (Oct. 6, 1951)",
+      "source": "ChampsOrChumps; Niner Noise"
+    },
+    {
+      "kind": "history",
+      "title": "Last playoff meeting (to this source)",
+      "text": "2022 NFC Championship, Jan. 29, 2023",
+      "detail": "Eagles won 31-7; Purdy tore his UCL on the opening drive",
+      "source": "49ers.com; ChampsOrChumps"
+    }
+  ],
+  "rivalry": {
+    "LA": [
+      {
+        "title": "First meeting",
+        "text": "Oct. 1, 1950 at Kezar Stadium. Rams 35, 49ers 14.",
+        "source": "49ers.com; Wikipedia"
+      },
+      {
+        "title": "Division originals",
+        "text": "The 49ers and Rams are the only two teams in the NFC West since it formed in 1970.",
+        "source": "49ers.com"
+      },
+      {
+        "title": "1989 NFC title game",
+        "text": "49ers 30, Rams 3 at Candlestick on Jan. 14, 1990, then a 55-10 win over Denver in Super Bowl XXIV.",
+        "source": "49ers.com; Wikipedia"
+      },
+      {
+        "title": "17 straight",
+        "text": "The 49ers beat the Rams 17 times in a row from 1990 to 1998. It ended Oct. 10, 1999, a 42-20 Rams win.",
+        "source": "49ers.com"
+      },
+      {
+        "title": "Biggest blowouts",
+        "text": "49ers 48-0 in 1987. Rams 56-7 in 1958.",
+        "source": "Wikipedia"
+      },
+      {
+        "title": "2021 NFC title game",
+        "text": "Rams 20, 49ers 17 after trailing 17-7 in the fourth quarter. The Rams went on to win Super Bowl LVI.",
+        "source": "Wikipedia; Ticketmaster blog"
+      },
+      {
+        "title": "Shanahan and McVay",
+        "text": "Kyle Shanahan and Sean McVay coached together in Washington before facing each other as head coaches.",
+        "source": "Yahoo Sports"
+      }
+    ],
+    "LAC": [
+      {
+        "title": "First meeting",
+        "text": "Sept. 17, 1972. 49ers 34, Chargers 3.",
+        "source": "Chargers.com"
+      },
+      {
+        "title": "Dead even",
+        "text": "The series is tied 8-8 over 16 meetings, counting Super Bowl XXIX.",
+        "source": "Chargers.com; ChampsOrChumps"
+      },
+      {
+        "title": "1994 preview",
+        "text": "The 49ers won 38-15 in San Diego during the 1994 regular season, weeks before meeting the Chargers again in the Super Bowl.",
+        "source": "Wikipedia; ChampsOrChumps"
+      },
+      {
+        "title": "Super Bowl XXIX",
+        "text": "49ers 49, Chargers 26 on Jan. 29, 1995. Steve Young threw a Super Bowl-record six TD passes and was MVP; Jerry Rice had 149 yards and 3 TDs.",
+        "source": "Wikipedia"
+      },
+      {
+        "title": "Scoring outbursts",
+        "text": "49ers 45-17 on Dec. 3, 2000. Chargers 48-19 in San Francisco on Oct. 15, 2006.",
+        "source": "Chargers.com"
+      },
+      {
+        "title": "Harbaugh connection",
+        "text": "Chargers coach Jim Harbaugh coached the 49ers from 2011 to 2014, going 49-22-1 with three straight NFC title games and a trip to Super Bowl XLVII.",
+        "source": "Chargers.com"
+      }
+    ],
+    "KC": [
+      {
+        "title": "First meeting",
+        "text": "Dec. 6, 1971 at Candlestick Park: Chiefs 26, 49ers 17.",
+        "source": "Sports Illustrated"
+      },
+      {
+        "title": "Series record",
+        "text": "Kansas City leads the all-time series 9-7 across 16 meetings, including two Super Bowls.",
+        "source": "Pro Football Network"
+      },
+      {
+        "title": "49ers' biggest win",
+        "text": "Nov. 17, 1985 at Candlestick: 49ers 31, Chiefs 3.",
+        "source": "Sports Illustrated"
+      },
+      {
+        "title": "Chiefs' biggest wins",
+        "text": "Chiefs 41, 49ers 0 on Oct. 1, 2006 and Chiefs 44, 49ers 9 on Nov. 30, 1997, both at Arrowhead.",
+        "source": "Sports Illustrated"
+      },
+      {
+        "title": "Super Bowl LIV",
+        "text": "The 49ers led 20-10 late in the third quarter before Kansas City rallied to win the championship.",
+        "source": "Pro Football Network"
+      },
+      {
+        "title": "Super Bowl LVIII",
+        "text": "Feb. 11, 2024: the Chiefs beat the 49ers in overtime on a 3-yard Mahomes touchdown pass to Mecole Hardman; San Francisco had led 22-19 after an overtime field goal.",
+        "source": "Pro Football Network"
+      },
+      {
+        "title": "Last 49ers win",
+        "text": "Oct. 5, 2014 at Levi's Stadium: 49ers 22, Chiefs 17, the most recent 49ers win in the series (7 wins in the 16-game series by the 9-7 record).",
+        "source": "Sports Illustrated"
+      }
+    ],
+    "PHI": [
+      {
+        "title": "First meeting",
+        "text": "Oct. 6, 1951 in Philadelphia: Eagles 21, 49ers 14.",
+        "source": "ChampsOrChumps; Niner Noise"
+      },
+      {
+        "title": "1996 wild-card shutout",
+        "text": "The 49ers beat the Eagles 14-0 in the NFC Wild Card game on Dec. 29, 1996 at San Francisco.",
+        "source": "Niner Noise; PhillyVoice; ChampsOrChumps"
+      },
+      {
+        "title": "2022 NFC title game",
+        "text": "Jan. 29, 2023: Eagles 31, 49ers 7 in Philadelphia. Purdy tore his UCL on the opening drive. The Eagles lost Super Bowl LVII to Kansas City.",
+        "source": "49ers.com; CBS News; ChampsOrChumps"
+      },
+      {
+        "title": "2020 meeting",
+        "text": "Oct. 4, 2020: Eagles 25, 49ers 20. Brandon Aiyuk hurdled an Eagles defender on a 38-yard touchdown run.",
+        "source": "Niner Noise; ChampsOrChumps"
+      },
+      {
+        "title": "2021 meeting",
+        "text": "Sept. 19, 2021: 49ers 17, Eagles 11 in Philadelphia. Jimmy Garoppolo scored both 49ers touchdowns.",
+        "source": "Niner Noise; PhillyVoice"
+      },
+      {
+        "title": "Rhodes connection",
+        "text": "Ray Rhodes was the 49ers' defensive coordinator before becoming Eagles head coach in 1995.",
+        "source": "Niner Noise"
+      }
+    ]
+  }
+}
