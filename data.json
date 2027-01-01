@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:15:00Z",
+  "updated": "2027-01-01T13:15:00Z",
   "games": [
     {
       "week": 1,
@@ -414,52 +414,64 @@
   ],
   "injuries": [
     {
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "injury": "Kidney",
+      "status": "Did not practice Wed (rest) or Thu; Shanahan expected to update Friday"
+    },
+    {
       "player": "Mike Evans",
       "pos": "WR",
-      "injury": "Achilles",
-      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
+      "injury": "Achilles (tendinitis, both legs)",
+      "status": "Did not practice Wed/Thu; Shanahan not optimistic he plays vs. PHI"
     },
     {
       "player": "Deebo Samuel",
       "pos": "WR",
       "injury": "Shoulder",
-      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
-    },
-    {
-      "player": "Deommodore Lenoir",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
+      "status": "Did not practice Wed/Thu; Shanahan not optimistic he plays vs. PHI"
     },
     {
       "player": "Dominick Puni",
       "pos": "G",
       "injury": "Knee",
-      "status": "Questionable vs. PHI per SI Week 17 injury listing (was out vs. KC)"
-    },
-    {
-      "player": "Romello Height",
-      "pos": "DE",
-      "injury": "Knee",
-      "status": "Left KC game, did not return; being monitored this week"
+      "status": "Did not practice Wed/Thu; questionable per SI Week 17 listing"
     },
     {
       "player": "Ji'Ayir Brown",
       "pos": "S",
       "injury": "Groin",
-      "status": "Left KC game, did not return; being monitored this week"
+      "status": "Did not practice Wed/Thu"
     },
     {
       "player": "Mykel Williams",
       "pos": "DE",
-      "injury": "Concussion evaluation",
-      "status": "Cleared to return vs. KC; being monitored this week"
+      "injury": "Concussion",
+      "status": "Did not participate Thursday"
+    },
+    {
+      "player": "Deommodore Lenoir",
+      "pos": "CB",
+      "injury": "Knee",
+      "status": "Limited Wed/Thu; questionable per SI Week 17 listing"
     },
     {
       "player": "Dre Greenlaw",
       "pos": "LB",
       "injury": "Neck",
-      "status": "Was questionable for KC; Week 17 status not yet reported"
+      "status": "DNP Wed; limited Thu"
+    },
+    {
+      "player": "Nate Hobbs",
+      "pos": "CB",
+      "injury": "Knee",
+      "status": "Limited Wed/Thu"
+    },
+    {
+      "player": "Siran Neal",
+      "pos": "DB",
+      "injury": "Knee/foot",
+      "status": "Limited Wed/Thu"
     }
   ],
   "notes": [
@@ -470,8 +482,8 @@
     },
     {
       "topic": "clinch",
-      "text": "The 49ers (13-2) hold the NFC's best record with two games left; the Bears and Lions are both 12-3 and meet in Week 17 at Soldier Field. After Detroit's 17-10 win over the Giants on Monday night, San Francisco's only Week 17 path to the No. 1 seed is beating the Eagles plus a Bears-Lions tie; otherwise it carries to Week 18. Seeding tiebreakers have not been resolved because San Francisco has not played either team this season.",
-      "source": "49ersWebZone, Dec 28; SI Week 17 clinching scenarios"
+      "text": "The 49ers (13-2) hold the NFC's best record with two games left; the Bears and Lions are both 12-3 and meet in Week 17 at Soldier Field. After Detroit's 17-10 win over the Giants on Monday night, San Francisco's only Week 17 path to the No. 1 seed is beating the Eagles plus a Bears-Lions tie; otherwise it carries to Week 18. Week 18 path: beat the Eagles, then the Cardinals, to clinch the No. 1 seed regardless of the Bears-Lions result. Seeding tiebreakers have not been resolved because San Francisco has not played either team this season.",
+      "source": "49ersWebZone, Dec 28; SI Week 17 clinching scenarios; NBC Sports Bay Area, Dec 28"
     },
     {
       "topic": "schedule",
@@ -490,8 +502,8 @@
     },
     {
       "topic": "injury",
-      "text": "Height (knee) and Brown (groin) left the KC game and did not return; Williams (concussion evaluation) was cleared. Evans, Samuel, Lenoir and Puni sat out and Shanahan said none were close to playing.",
-      "source": "49ersWebZone, Dec 27"
+      "text": "McCaffrey (kidney) missed Wed and Thu practice. Evans (Achilles), Samuel (shoulder), Puni (knee) and S Brown (groin) did not practice Thursday; Shanahan was not optimistic about Evans or Samuel and the team may rest them for the rest of the regular season. Williams (concussion) also sat Thursday; Lenoir, Greenlaw, Hobbs and Neal were limited.",
+      "source": "49ersWebZone Thu practice report, Dec 31; PhillyVoice Dec 30-31; SI Dec 29"
     },
     {
       "topic": "nfc",
@@ -521,8 +533,8 @@
     {
       "kind": "key",
       "title": "Injury watch",
-      "text": "Evans (Achilles), Samuel (shoulder), Lenoir (knee) and Puni (knee) were out vs. KC; rookie DE Romello Height (knee) and S Ji'Ayir Brown (groin) left the game.",
-      "source": "49ersWebZone, Dec 27"
+      "text": "McCaffrey (kidney) missed Wed and Thu practice; Evans (Achilles), Samuel (shoulder), Puni (knee) and Brown (groin) also did not practice Thursday. Shanahan was not optimistic about Evans and Samuel.",
+      "source": "49ersWebZone Thu practice report, Dec 31; PhillyVoice Dec 30-31; SI Dec 29"
     },
     {
       "kind": "key",
