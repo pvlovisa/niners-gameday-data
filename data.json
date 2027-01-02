@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:15:00Z",
+  "updated": "2027-01-02T13:09:19Z",
   "games": [
     {
       "week": 1,
@@ -417,19 +417,19 @@
       "player": "Christian McCaffrey",
       "pos": "RB",
       "injury": "Kidney",
-      "status": "Did not practice Wed (rest) or Thu; Shanahan expected to update Friday"
+      "status": "OUT vs. PHI (kidney; Shanahan said no laceration, could return Week 18)"
     },
     {
       "player": "Mike Evans",
       "pos": "WR",
       "injury": "Achilles (tendinitis, both legs)",
-      "status": "Did not practice Wed/Thu; Shanahan not optimistic he plays vs. PHI"
+      "status": "OUT vs. PHI (Achilles)"
     },
     {
       "player": "Deebo Samuel",
       "pos": "WR",
       "injury": "Shoulder",
-      "status": "Did not practice Wed/Thu; Shanahan not optimistic he plays vs. PHI"
+      "status": "OUT vs. PHI (shoulder)"
     },
     {
       "player": "Dominick Puni",
@@ -502,8 +502,8 @@
     },
     {
       "topic": "injury",
-      "text": "McCaffrey (kidney) missed Wed and Thu practice. Evans (Achilles), Samuel (shoulder), Puni (knee) and S Brown (groin) did not practice Thursday; Shanahan was not optimistic about Evans or Samuel and the team may rest them for the rest of the regular season. Williams (concussion) also sat Thursday; Lenoir, Greenlaw, Hobbs and Neal were limited.",
-      "source": "49ersWebZone Thu practice report, Dec 31; PhillyVoice Dec 30-31; SI Dec 29"
+      "text": "McCaffrey (kidney), Evans (Achilles) and Samuel (shoulder) are out vs. the Eagles; Shanahan said McCaffrey did not suffer a laceration and could return in Week 18. Puni, Brown and Mykel Williams did not practice Thursday.",
+      "source": "Bleacher Report, Jan 1; TeamRankings (12/31 practice report)"
     },
     {
       "topic": "nfc",
@@ -533,8 +533,8 @@
     {
       "kind": "key",
       "title": "Injury watch",
-      "text": "McCaffrey (kidney) missed Wed and Thu practice; Evans (Achilles), Samuel (shoulder), Puni (knee) and Brown (groin) also did not practice Thursday. Shanahan was not optimistic about Evans and Samuel.",
-      "source": "49ersWebZone Thu practice report, Dec 31; PhillyVoice Dec 30-31; SI Dec 29"
+      "text": "McCaffrey (kidney), Evans (Achilles) and Samuel (shoulder) are out for Sunday; Puni (knee), Brown (groin) and Mykel Williams (concussion) did not practice Thursday.",
+      "source": "Bleacher Report, Jan 1; TeamRankings 12/31"
     },
     {
       "kind": "key",
